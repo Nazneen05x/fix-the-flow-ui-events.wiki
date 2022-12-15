@@ -13,4 +13,5 @@
 9. >  Fix  - code: https://github.com/Nazneen05x/fix-the-flow-ui-events/blob/main/assets/style/style.css#L219-L238
 10. > User  - code: https://github.com/Nazneen05x/fix-the-flow-ui-events/blob/main/assets/style/style.css#L241-L252
 ### JavaScript 👩🏿‍💻:
+> Bekijk de JavaScript code: https://github.com/Nazneen05x/fix-the-flow-ui-events/blob/main/assets/script/main.js
 # Integreren ✒️ - Testen 🧪
