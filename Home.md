@@ -1,6 +1,11 @@
 # Analyseren 🔎 - Ontwerpen 🖌️
 
 # Bouwen 🛠️
+Ik heb geprobeerd om de buttons te maken die ik heb geschetst (bedacht). Paar buttons zijn gelukt om na te maken, de andere buttons heb ik een andere animatie gegeven. 
+
+**Deze buttons zijn gelukt om na te maken:**
+
+
 ### CSS 👩‍🎨
 1. >  Flow  - code: https://github.com/Nazneen05x/fix-the-flow-ui-events/blob/main/assets/style/style.css#L83-L94
 2. >  The  - code: https://github.com/Nazneen05x/fix-the-flow-ui-events/blob/main/assets/style/style.css#L97-L114
