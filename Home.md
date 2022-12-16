@@ -1,10 +1,17 @@
-# Analyseren 🔎 - Ontwerpen 🖌️.
+# Analyseren 🔎 - Ontwerpen 🖌️
 > **Doel opdracht:** Een oefening in ui-events waarin je experimenteert met muis, keyboard, touch én apparaat interactie en de afhandeling daarvan doormiddel van javascript.
 # Bouwen 🛠️
 Ik heb geprobeerd om de buttons te maken die ik heb geschetst (bedacht). Paar buttons zijn gelukt om na te maken, de andere buttons heb ik een andere animatie gegeven. 
 
 **Deze buttons zijn gelukt om na te maken:**
 
+* Frontend **(bijna gelukt)**
+* Design
+* Sprint 5
+* The
+* Flow 
+* User
+* Interface
 
 ### CSS 👩‍🎨
 1. >  Flow  - code: https://github.com/Nazneen05x/fix-the-flow-ui-events/blob/main/assets/style/style.css#L83-L94
