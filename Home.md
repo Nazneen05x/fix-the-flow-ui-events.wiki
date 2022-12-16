@@ -1,5 +1,5 @@
 # Analyseren 🔎 - Ontwerpen 🖌️.
-> Doel opdracht: Een oefening in ui-events waarin je experimenteert met muis, keyboard, touch én apparaat interactie en de afhandeling daarvan doormiddel van javascript.
+> **Doel opdracht:** Een oefening in ui-events waarin je experimenteert met muis, keyboard, touch én apparaat interactie en de afhandeling daarvan doormiddel van javascript.
 # Bouwen 🛠️
 Ik heb geprobeerd om de buttons te maken die ik heb geschetst (bedacht). Paar buttons zijn gelukt om na te maken, de andere buttons heb ik een andere animatie gegeven. 
 
