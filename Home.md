@@ -1,5 +1,11 @@
 # Analyseren 🔎 - Ontwerpen 🖌️
 > **Doel opdracht:** Een oefening in ui-events waarin je experimenteert met muis, keyboard, touch én apparaat interactie en de afhandeling daarvan doormiddel van javascript.
+
+### Hoe werkt de buttons (code):
+Elk button bevat een animation-name en een animation-duration. Met animation-name, geef je de animation een naam en met een animation-duration geef je aan hoe lang het animation moet duren.
+
+Om de animation te kunnen maken (laten werken) moet je een @keyframe gebruiken. Elk button bevat dus een @keyframe. Het verschild per button welke waarde (elementen) erin de @keyframes moet. Bekijk de code, om achter te komen welke waarde elk button heeft bij de @keyframes.
+
 # Bouwen 🛠️
 Ik heb geprobeerd om de buttons te maken die ik heb geschetst (bedacht). Paar buttons zijn gelukt om na te maken, de andere buttons heb ik een andere animatie gegeven. 
 
