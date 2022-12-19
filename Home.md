@@ -1,6 +1,10 @@
 # Analyseren 🔎 - Ontwerpen 🖌️
 > **Doel opdracht:** Een oefening in ui-events waarin je experimenteert met muis, keyboard, touch én apparaat interactie en de afhandeling daarvan doormiddel van javascript.
 
+![image](https://user-images.githubusercontent.com/112861261/208382765-fee3734e-90b3-4dd7-b023-95e94482c2ca.png)
+![image](https://user-images.githubusercontent.com/112861261/208382840-54ee9bd2-13ac-4369-9420-83ff2c43b983.png)
+
+
 ### Hoe werkt de buttons (code):
 Elk button bevat een animation-name en een animation-duration. Met animation-name, geef je de animation een naam en met een animation-duration geef je aan hoe lang het animation moet duren.
 
